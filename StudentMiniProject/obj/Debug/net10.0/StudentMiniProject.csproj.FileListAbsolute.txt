@@ -1,0 +1,14 @@
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\bin\Debug\net10.0\StudentMiniProject.exe
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\bin\Debug\net10.0\StudentMiniProject.deps.json
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\bin\Debug\net10.0\StudentMiniProject.runtimeconfig.json
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\bin\Debug\net10.0\StudentMiniProject.dll
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\bin\Debug\net10.0\StudentMiniProject.pdb
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\StudentMiniProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\StudentMiniProject.AssemblyInfoInputs.cache
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\StudentMiniProject.AssemblyInfo.cs
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\StudentMiniProject.csproj.CoreCompileInputs.cache
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\StudentMiniProject.dll
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\refint\StudentMiniProject.dll
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\StudentMiniProject.pdb
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\StudentMiniProject.genruntimeconfig.cache
+D:\Code\BootCampCSharp\StudentMiniProject\StudentMiniProject\obj\Debug\net10.0\ref\StudentMiniProject.dll
